@@ -11,7 +11,10 @@ use n2n\web\http\annotation\AnnoPath;
 use n2n\web\http\annotation\AnnoPost;
 use n2n\web\http\annotation\AnnoGet;
 use n2n\web\dispatch\DispatchContext;
+use n2n\web\http\attribute\CsrfProtectionDisabled;
 
+
+#[CsrfProtectionDisabled]
 class BotFilter extends ControllerAdapter {
 	private static function _annos(AnnoInit $ai) {
 		$ai->m('doCheckPost', new AnnoPath('**'), new AnnoPost());

@@ -36,6 +36,7 @@
 		}
 	},
 	"require-dev" : {
+        "n2n/n2n-web": "^7.5",
 		"n2n/hangar" : "^8.0.0",
 		"n2n/page": "^1.6",
         "hnm/bstmpl": "^3",
